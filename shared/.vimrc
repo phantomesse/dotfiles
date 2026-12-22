@@ -6,12 +6,9 @@ call plug#begin('~/.vim/plugged')
 
 " All of your plugins must be added before the following line.
 call plug#begin('~/.vim/plugged')
-Plug 'dart-lang/dart-vim-plugin'
 Plug 'natebosch/vim-lsc'
-Plug 'PotatoesMaster/i3-vim-syntax'
 Plug 'scrooloose/nerdtree'
 Plug 'scrooloose/nerdcommenter'
-Plug 'leafgarland/typescript-vim'
 Plug 'ap/vim-css-color'
 call plug#end()
 
