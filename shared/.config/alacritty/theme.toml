@@ -1,0 +1,74 @@
+# Garden Olive: an Alacritty theme sampled from the floral wallpaper.
+#
+# The background is the darker olive-lime green from the menu-bar screenshot.
+# That same green also appears in the wallpaper's olive leaves. Every other
+# color comes from the wallpaper's own pixels (the median of a cluster of real
+# pixels).
+#
+# This green is a mid-tone, so text is light (white petals). Dark text would
+# top out around 4:1 contrast. The ANSI colors use the wallpaper's lightest
+# tones so they stay readable. The wallpaper has no true blues, cyans or
+# purples, so the blue, cyan and magenta slots use pale teal, aquamarine and
+# tulip pink.
+#
+# Usage (Alacritty 0.14+), in ~/.config/alacritty/alacritty.toml:
+#   [general]
+#   import = ["~/.config/alacritty/themes/garden_olive.toml"]
+# (On Alacritty 0.13, put the `import = [...]` line at the top level instead.)
+
+[colors.primary]
+background = "#45520f"     # olive-lime leaf, from the screenshot
+foreground = "#fdfbef"     # white petals
+dim_foreground = "#ccc7ae" # pale paint flecks
+
+[colors.cursor]
+text = "#140501"   # dark soil
+cursor = "#cad448" # lime leaves
+
+[colors.vi_mode_cursor]
+text = "#140501"   # dark soil
+cursor = "#ff6e4a" # red flowers
+
+[colors.selection]
+text = "CellForeground"
+background = "#1e3818"  # forest-green backdrop
+
+[colors.search.matches]
+foreground = "#140501" # dark soil
+background = "#c89d4a" # ochre leaves
+
+[colors.search.focused_match]
+foreground = "#140501" # dark soil
+background = "#ff8e63" # orange petal highlights
+
+[colors.hints.start]
+foreground = "#140501" # dark soil
+background = "#ff6e4a" # red flowers
+
+[colors.hints.end]
+foreground = "#140501" # dark soil
+background = "#f4e7c3" # cream petals
+
+[colors.footer_bar]
+foreground = "#cad448" # lime leaves
+background = "#1e3818" # forest-green backdrop
+
+[colors.normal]
+black = "#140501"   # dark soil
+red = "#ff927b"     # red berry highlights
+green = "#a8ca71"   # light green leaves
+yellow = "#e2b784"  # peach petal shading
+blue = "#84c7a2"    # aqua leaf tip
+magenta = "#eba3a0" # tulip pink
+cyan = "#64d9b2"    # aquamarine leaf
+white = "#f4e7c3"   # cream petals
+
+[colors.bright]
+black = "#bcb6a0"   # petal shadows
+red = "#ff9b83"     # palest berry highlights
+green = "#cae2a1"   # palest green leaves
+yellow = "#f7d3a6"  # peach petals
+blue = "#95d3af"    # palest aqua leaf tip
+magenta = "#eea9a5" # palest tulip pink
+cyan = "#68e0bb"    # aquamarine highlights
+white = "#fefffa"   # brightest petals
