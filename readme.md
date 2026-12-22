@@ -52,13 +52,6 @@ To improve the terminal experience, install the following:
 
 * [tmux](https://github.com/tmux/tmux) - a terminal multiplexer that allows
   split screens and multiple panes within the terminal
-* [colorls](https://github.com/athityakumar/colorls) - adds icons to `ls`
-  * To get the icons to show up, make sure that a font from
-    [nerd-fonts](https://github.com/ryanoasis/nerd-fonts) is installed
-  * If `gem` installing `colorls` doesn't work, try installing `ruby-dev`:
-    ```
-    sudo apt-get install ruby-dev
-    ```
 * [vim-plug](https://github.com/junegunn/vim-plug) - plugin manager for vim
   * Install plugins by opening `vim` and running `:PlugInstall`
 
